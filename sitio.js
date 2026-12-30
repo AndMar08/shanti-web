@@ -66,6 +66,9 @@ $('mapa').innerHTML = previa
   ? '<img src="img/exterior.jpg" alt="Vista del spa hacia el valle"><p>Aquí va el mapa satelital. Se activa cuando el sitio esté publicado.</p>'
   : `<iframe title="Mapa satelital" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="${satelital}"></iframe>`;
 
+$('waDirecto').href = `https://wa.me/${D.whatsapp}?text=${encodeURIComponent('Hola, quiero información de Shanti Spa.')}`;
+if (U.llegada.length) { $('pasos').hidden = false; $('pasosL').innerHTML = U.llegada.map(p => `<li><img src="${p.foto}" alt="${p.texto}" loading="lazy"><p>${p.texto}</p></li>`).join(''); }
+
 /* Reservas */
 const min = new Date(); min.setDate(min.getDate() + D.diasMinimos);
 const iso = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');

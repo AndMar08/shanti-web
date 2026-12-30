@@ -11,7 +11,10 @@ const SHANTI = {
     // Formato: "latitud,longitud". Mientras diga null, el mapa llega solo hasta el pueblo.
     puntoExacto: null,
     // Indicaciones del último tramo (desvío, vereda, portería, parqueadero). null = no se muestra.
-    ultimoTramo: null
+    ultimoTramo: null,
+    // Fotos de la llegada, en orden. Mientras esté vacío no se muestra nada. Ejemplo:
+    // { foto: "img/llegada-1.jpg", texto: "Toma el desvío a la derecha" }
+    llegada: []
   },
 
   // Bono de descuento. Se oculta solo después de la fecha "hasta" (año-mes-día). null = sin bono.
