@@ -21,7 +21,7 @@ const SHANTI = {
   bono: { porcentaje: 20, aplica: "todas nuestras terapias de relajación", hasta: "2027-03-31" },
 
   // Horario de EJEMPLO: cámbialo por el real. dias: 0 domingo, 1 lunes ... 6 sábado.
-  agenda: { dias: [0, 1, 2, 3, 4, 5, 6], abre: "09:00", cierra: "18:00", cada: 60, pausa: 30, cupos: 1, cerrados: [] },
+  agenda: { dias: [0, 1, 2, 3, 4, 5, 6], abre: "09:00", cierra: "18:00", cada: 60, pausa: 30, cupos: 2, cerrados: [] },
 
   // Dirección del conector de Google (Calendar + Drive + correo). null = las reservas van por WhatsApp.
   google: null,

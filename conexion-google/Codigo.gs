@@ -27,7 +27,7 @@ function instalar() {
   r.getRange('C2:C').setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(['Por confirmar', 'Confirmada', 'Atendida', 'Cancelada'], true).build());
   var m = l.insertSheet('Mensajes'); m.getRange('A:F').setNumberFormat('@'); m.appendRow(['Recibido', 'Estado', 'Motivo', 'Nombre', 'Contacto', 'Mensaje']); m.setFrozenRows(1);
   var a = l.insertSheet('Horario'); a.getRange('A:B').setNumberFormat('@');
-  a.getRange(1, 1, 7, 2).setValues([['Días que atienden (0 domingo a 6 sábado)', '0,1,2,3,4,5,6'], ['Abren', '09:00'], ['Cierran', '18:00'], ['Una hora de inicio cada (minutos)', '60'], ['Minutos entre citas', '30'], ['Reservas al mismo tiempo', '1'], ['Fechas cerradas (2027-01-01, separadas por coma)', '']]);
+  a.getRange(1, 1, 7, 2).setValues([['Días que atienden (0 domingo a 6 sábado)', '0,1,2,3,4,5,6'], ['Abren', '09:00'], ['Cierran', '18:00'], ['Una hora de inicio cada (minutos)', '60'], ['Minutos entre citas', '30'], ['Reservas al mismo tiempo', '2'], ['Fechas cerradas (2027-01-01, separadas por coma)', '']]);
   p.setProperty('calendario', CalendarApp.createCalendar('Shanti - Reservas', { timeZone: ZONA }).getId());
   p.setProperty('hoja', l.getId());
   ScriptApp.newTrigger('alEditar').forSpreadsheet(l).onEdit().create();
