@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<title>Shanti Spa</title>
+<meta name="claude:search" content="Sitio web de Shanti Spa en San Francisco, Cundinamarca. Muestra masajes, circuitos en pareja, rituales y faciales con precios, fotos y videos del lugar, cómo llegar con mapa satelital y formularios de reserva con horas libres y de consultas. Incluye un panel para gestionar reservas, agenda y mensajes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Masajes, circuitos en pareja, rituales con jacuzzi y cuidado facial con vista a la montaña en San Francisco, Cundinamarca. Reserva por WhatsApp.">
+<link rel="icon" href="img/loto.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#servicios">Ir a los servicios</a>
+
+<header class="hero" id="inicio">
+  <div class="panel">
+    <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#tecnicas">Técnicas</a><a href="#espacios">Espacios</a><a href="#llegar">Cómo llegar</a><a href="#reservar">Reservar</a></nav>
+    <div class="marca"><img class="loto" src="img/loto.png" alt="" width="399" height="230"><img class="letras" src="img/shanti.svg" alt="Shanti" width="248" height="52"><span>Spa, desde 2020</span></div>
+    <div>
+      <h1>Belleza para el cuerpo, tranquilidad para el espíritu</h1>
+      <p>Masajes, rituales y cuidado facial con la montaña al otro lado del vidrio, en San Francisco, Cundinamarca.</p>
+      <p class="acciones"><a class="boton" href="#reservar">Reservar</a><a class="enlace" href="#servicios">Ver servicios y precios</a></p>
+    </div>
+  </div>
+  <div class="foto"><img src="img/terraza.jpg" alt="Cabina de masajes con balcón y ventanales hacia la montaña" width="1280" height="960" fetchpriority="high"></div>
+</header>
+
+<main>
+<section class="servicio-vivo">
+  <div class="ancho dos">
+    <div class="video"><video id="v1" src="video/piedras.mp4" poster="img/piedras.jpg" muted loop playsinline preload="metadata" aria-label="Piedras volcánicas, aceites y esencias en la cabina"></video><button type="button" data-video="v1">Reproducir</button></div>
+    <div>
+      <h2>Así se siente una sesión</h2>
+      <p class="grande">Luz baja, aceite tibio y unas manos que saben dónde está la tensión.</p>
+      <p>Llegas 15 minutos antes, dejas el afán en la entrada y pasas a tu cabina. La aromaterapia acompaña casi todos los masajes, y los rituales incluyen jacuzzi.</p>
+    </div>
+  </div>
+</section>
+
+<section id="elegir">
+  <div class="ancho">
+    <h2>Encuentra tu sesión</h2>
+    <div class="filtros">
+      <fieldset><legend>¿Para quién es?</legend><label><input type="radio" name="quien" value="pareja" checked><span>En pareja</span></label><label><input type="radio" name="quien" value="uno"><span>Para mí</span></label><label><input type="radio" name="quien" value="nino"><span>Para un niño</span></label></fieldset>
+      <fieldset><legend>¿Cuánto tiempo tienes?</legend><label><input type="radio" name="tiempo" value="60"><span>Hasta 1 hora</span></label><label><input type="radio" name="tiempo" value="80" checked><span>Hasta 80 minutos</span></label><label><input type="radio" name="tiempo" value="180"><span>Hasta 3 horas</span></label></fieldset>
+    </div>
+    <div id="hallados" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="ancho"><h2>Servicios y precios</h2><p class="sub">Precios en pesos colombianos. Abre cada servicio para ver qué incluye.</p></div>
+  <div id="menu"></div>
+</section>
+
+<section id="tecnicas">
+  <div class="ancho dos">
+    <div class="video"><video id="vt" src="video/aromas.mp4" poster="img/v-aromas.jpg" muted loop playsinline preload="none" aria-label="Esencias en recipientes de vidrio sobre la pared"></video><button type="button" data-video="vt">Reproducir</button></div>
+    <div><h2>Qué usamos en cada terapia</h2><dl id="tec"></dl></div>
+  </div>
+</section>
+
+<section id="espacios">
+  <div class="ancho"><h2>Conoce los espacios</h2></div>
+  <div class="cuatro" id="esp"></div>
+</section>
+
+<section class="bono" id="bono" hidden>
+  <div class="ancho dos">
+    <div class="tarjeta"><img src="img/loto.png" alt="" width="399" height="230"><strong id="bonoP"></strong><span id="bonoA"></span></div>
+    <div><h2>¿Tienes nuestro bono?</h2><p class="grande" id="bonoT"></p><p>Márcalo al reservar y te confirmamos el valor con el descuento.</p><p class="acciones"><a class="boton" href="#reservar" id="usar">Reservar con mi bono</a></p></div>
+  </div>
+</section>
+
+<section id="lugar">
+  <div class="ancho cab"><h2>Fotos del lugar</h2><div class="flechas"><button type="button" id="ant" aria-label="Foto anterior">‹</button><button type="button" id="sig" aria-label="Foto siguiente">›</button></div></div>
+  <div class="tira" id="tira" tabindex="0" aria-label="Fotos del spa"></div>
+</section>
+
+<section id="llegar">
+  <div class="mapa" id="mapa"></div>
+  <div class="ruta">
+    <h2>Cómo llegar</h2>
+    <p class="grande" id="muni"></p>
+    <p>Desde Bogotá sales por la calle 80 y tomas la vía a Medellín. Pasas por El Rosal y encuentras San Francisco antes de llegar a La Vega.</p>
+    <p id="tramo"></p>
+    <p class="acciones" id="rutas"></p>
+  </div>
+</section>
+
+<section class="movil">
+  <img src="img/camilla.jpg" alt="Camilla con almohada y manta bordadas de Shanti" loading="lazy">
+  <div><h2>También vamos a donde estés</h2><p class="grande">Llevamos la sesión a tu casa, finca u hotel.</p><p>Al escribirnos cuéntanos el lugar, cuántas personas son y si hay un espacio tranquilo para la camilla. Te confirmamos si llegamos hasta allá.</p><p class="acciones"><a class="boton" href="#reservar" id="domi">Pedir a domicilio</a></p></div>
+</section>
+
+<section id="reservar">
+  <div class="ancho dos">
+    <div>
+      <h2>Reserva tu espacio</h2>
+      <p class="grande">Elige el servicio, el día y una hora libre. Te confirmamos por WhatsApp.</p>
+      <p>Las reservas se hacen con dos días o más de anticipación.</p>
+      <p>También puedes escribir directo al <b id="tel"></b>.</p>
+    </div>
+    <form id="form" novalidate>
+      <label for="serv">Servicio</label><select id="serv"></select>
+      <div class="par"><div><label for="fecha">Fecha</label><input type="date" id="fecha"></div>
+      <div><label for="hora">Hora</label><select id="hora"><option value="">Elige la fecha</option></select></div></div>
+      <label for="donde">Dónde lo quieres</label><select id="donde"><option>En el spa</option><option>A domicilio o en mi hotel</option></select>
+      <div id="filaZona" hidden><label for="zona">Municipio y nombre del hotel o finca</label><input id="zona" maxlength="140"></div>
+      <div class="par"><div><label for="nombre">Tu nombre</label><input id="nombre" autocomplete="name" maxlength="80"></div>
+      <div><label for="celular">Tu celular</label><input type="tel" id="celular" autocomplete="tel" maxlength="20"></div></div>
+      <label for="correo">Tu correo (opcional)</label><input type="email" id="correo" autocomplete="email" maxlength="120">
+      <label for="notas">¿Algo que debamos saber? (opcional)</label><textarea id="notas" rows="2" maxlength="400" placeholder="Es un aniversario, vamos con un niño…"></textarea>
+      <label class="marca-bono" id="filaBono" hidden><input type="checkbox" id="tengo"> <span>Tengo el bono de descuento</span></label>
+      <label class="marca-bono"><input type="checkbox" id="acepta"> <span>Autorizo a Shanti a usar mis datos para gestionar mi reserva</span></label>
+      <p id="error" role="alert"></p>
+      <button class="boton" type="submit" id="envia">Solicitar reserva</button>
+      <div id="listo" hidden tabindex="-1"><h3 id="listoT"></h3><p id="msj"></p><a class="boton" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+
+<section id="escribenos">
+  <div class="ancho dos">
+    <div><h2>Escríbenos</h2><p class="grande">Consultas, peticiones, sugerencias o algo que no salió bien. Lo leemos y te respondemos.</p></div>
+    <form id="form2" novalidate>
+      <label for="clase">Motivo</label><select id="clase"><option>Consulta</option><option>Petición</option><option>Queja o reclamo</option><option>Sugerencia</option><option>Felicitación</option><option>Eventos y grupos</option></select>
+      <label for="texto">Tu mensaje</label><textarea id="texto" rows="4" maxlength="1000"></textarea>
+      <div class="par"><div><label for="nombre2">Tu nombre</label><input id="nombre2" autocomplete="name" maxlength="80"></div>
+      <div><label for="contacto">Celular o correo</label><input id="contacto" maxlength="120"></div></div>
+      <label class="marca-bono"><input type="checkbox" id="acepta2"> <span>Autorizo a Shanti a usar mis datos para responderme</span></label>
+      <p id="error2" role="alert"></p>
+      <button class="boton" type="submit" id="envia2">Enviar mensaje</button>
+      <div id="listo2" hidden tabindex="-1"><h3 id="listo2T"></h3><p id="msj2"></p><a class="boton" id="wa2" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+
+<section class="politicas" id="preguntas">
+  <div class="ancho dos"><h2>Preguntas frecuentes</h2><div id="faq"></div></div>
+</section>
+</main>
+<section id="panel" hidden></section>
+
+<footer><div class="ancho"><div><img src="img/shanti.svg" alt="Shanti" width="248" height="52"><p id="pie"></p><p><a href="#panel" id="abrePanel" hidden>Abrir el panel de Shanti</a></p></div>
+<div class="qrs"><figure><img src="qr/qr-whatsapp.svg" alt="Código QR para escribir por WhatsApp" width="150" height="150"><figcaption>WhatsApp</figcaption></figure><figure><img src="qr/qr-instagram.svg" alt="Código QR del Instagram de Shanti" width="150" height="150"><figcaption>Instagram</figcaption></figure></div></div></footer>
+<dialog id="visor" aria-label="Foto ampliada"><button type="button" id="cerrar">Cerrar</button><img id="grande" alt=""><p id="pieFoto"></p></dialog>
+<a class="fijo" href="#reservar">Reservar por WhatsApp</a>
+<script src="datos.js"></script>
+<script src="conexion.js"></script>
+<script src="sitio.js"></script>
+<script>if (CONEXION.enClaude) document.body.append(Object.assign(document.createElement("script"), { src: "panel.js" }))</script>
+</body>
+</html>
